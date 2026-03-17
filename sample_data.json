@@ -1,0 +1,42 @@
+[
+  {
+    "id": "claude-overview",
+    "text": "Claude is a family of large language models developed by Anthropic. Claude is designed to be helpful, harmless, and honest. The latest models include Claude Opus 4.6 (most capable), Claude Sonnet 4.6 (balanced), and Claude Haiku 4.5 (fastest). Claude supports tool use, vision, extended thinking, and context windows up to 200K tokens.",
+    "metadata": {"source": "anthropic-docs", "topic": "overview"}
+  },
+  {
+    "id": "claude-tool-use",
+    "text": "Claude's tool use feature allows the model to call external functions during a conversation. The developer defines tools with JSON Schema input specifications. When Claude determines a tool would help answer a query, it returns a tool_use block with the function name and arguments. The developer executes the function and returns results as tool_result blocks. Claude can chain multiple tool calls in a single turn, enabling complex multi-step reasoning.",
+    "metadata": {"source": "anthropic-docs", "topic": "tool-use"}
+  },
+  {
+    "id": "rag-definition",
+    "text": "Retrieval-Augmented Generation (RAG) is a technique that enhances LLM responses by first retrieving relevant documents from a knowledge base, then passing them as context to the model. This reduces hallucinations and allows the model to answer questions about private or up-to-date information not in its training data. Key components: document chunking, embedding generation, vector storage, similarity search, and prompt augmentation.",
+    "metadata": {"source": "ai-concepts", "topic": "rag"}
+  },
+  {
+    "id": "agentic-rag",
+    "text": "Agentic RAG extends traditional RAG by giving the LLM agency over the retrieval process. Instead of a single retrieve-then-generate pass, the agent decides when to search, what queries to use, and whether results are sufficient. It can reformulate queries, search multiple times with different strategies, cross-reference results, and reason about information gaps before generating a final answer. This approach significantly improves answer quality for complex, multi-faceted questions.",
+    "metadata": {"source": "ai-concepts", "topic": "agentic-rag"}
+  },
+  {
+    "id": "chromadb-overview",
+    "text": "ChromaDB is an open-source embedding database designed for AI applications. It provides automatic embedding generation using sentence-transformers, persistent storage, and fast similarity search with HNSW indexing. ChromaDB supports metadata filtering, multiple distance metrics (cosine, L2, inner product), and can run embedded in Python or as a client-server architecture.",
+    "metadata": {"source": "chromadb-docs", "topic": "vector-db"}
+  },
+  {
+    "id": "fastapi-overview",
+    "text": "FastAPI is a modern Python web framework for building APIs. It leverages Python type hints for automatic request validation, serialization, and OpenAPI documentation. FastAPI is built on Starlette (ASGI) and Pydantic, offering high performance comparable to Node.js and Go. Key features include dependency injection, async support, automatic interactive docs (Swagger UI), and WebSocket support.",
+    "metadata": {"source": "fastapi-docs", "topic": "web-framework"}
+  },
+  {
+    "id": "embedding-models",
+    "text": "Embedding models convert text into dense numerical vectors that capture semantic meaning. Similar texts produce vectors that are close together in the embedding space. Popular embedding models include OpenAI text-embedding-3, Cohere embed-v3, and open-source options like all-MiniLM-L6-v2 and BGE. The choice of embedding model affects retrieval quality, with larger models generally producing better results at the cost of speed and memory.",
+    "metadata": {"source": "ai-concepts", "topic": "embeddings"}
+  },
+  {
+    "id": "prompt-engineering",
+    "text": "Effective prompt engineering for RAG agents includes: (1) Clear system prompts defining the agent's role and workflow, (2) Tool descriptions that guide when and how to use each tool, (3) Instructions for iterative refinement when initial results are poor, (4) Guidelines for citing sources and handling knowledge gaps, (5) Constraints on response format and length. The system prompt is the primary mechanism for controlling agent behavior.",
+    "metadata": {"source": "ai-concepts", "topic": "prompt-engineering"}
+  }
+]
